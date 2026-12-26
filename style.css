@@ -129,14 +129,17 @@ img {
     align-items: center;
     color: var(--white);
 
-    background:
-    linear-gradient(
-        90deg,
-        rgba(0,0,0,0.65),
-        rgba(0,0,0,0.05)
-    ),
-    url("./images/banners/hero-main.jpg")
-    center / cover no-repeat;
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.65),
+            rgba(0, 0, 0, 0.05)
+        ),
+        url("./images/banners/hero-main.jpg");
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
 }
 
 .hero-content {
