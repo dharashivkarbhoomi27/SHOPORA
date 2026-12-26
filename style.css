@@ -130,13 +130,13 @@ img {
     color: var(--white);
 
     background:
-        linear-gradient(
-            90deg,
-            rgba(0,0,0,0.65),
-            rgba(0,0,0,0.05)
-        ),
-        url("../images/banners/hero-main.jpg")
-        center / cover no-repeat;
+    linear-gradient(
+        90deg,
+        rgba(0,0,0,0.65),
+        rgba(0,0,0,0.05)
+    ),
+    url("./images/banners/hero-main.jpg")
+    center / cover no-repeat;
 }
 
 .hero-content {
